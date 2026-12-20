@@ -1,7 +1,7 @@
 # Student Course Registration Database
 
-**Student:** [Your full name]  
-**Student ID:** [Your student ID]  
+**Student:** [Rauf Efendiyev]  
+**Student ID:** [123456]  
 **DBMS:** PostgreSQL 15+
 
 ## Project overview
