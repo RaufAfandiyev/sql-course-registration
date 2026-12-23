@@ -1,5 +1,4 @@
--- Sample data for Student Course Registration
--- Run after schema.sql. All names and contact details are fictional.
+
 
 INSERT INTO departments (department_id, department_name, building) VALUES
     (1, 'Computer Science', 'A Building'),

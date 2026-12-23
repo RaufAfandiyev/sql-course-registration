@@ -1,6 +1,4 @@
--- Student Course Registration Database
--- DBMS: PostgreSQL 15+
--- Run this file first in an empty database.
+
 
 DROP TABLE IF EXISTS enrollments;
 DROP TABLE IF EXISTS courses;
@@ -65,6 +63,6 @@ CREATE TABLE enrollments (
         FOREIGN KEY (course_id) REFERENCES courses(course_id)
 );
 
--- Helpful indexes for common joins and filtering
+
 CREATE INDEX idx_enrollments_course ON enrollments(course_id);
 CREATE INDEX idx_courses_department ON courses(department_id);
